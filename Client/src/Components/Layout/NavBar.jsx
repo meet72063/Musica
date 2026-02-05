@@ -51,8 +51,8 @@ const NavBar = () => {
         <div className='logo'>
           <div>
             <img src="/Spotify.png" alt="logo" width="50px" height="50px" />
-          <MusicNoteSharp style={{ color: '#ef4444' }} />
-          <h1 className='text-red-500'> Musica</h1>
+          <MusicNoteSharp />
+          <h1 className=''> Musica</h1>
           </div>
           
           <button className='hamburger'>
